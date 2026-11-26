@@ -10,7 +10,7 @@ coverImage: '/images/earthsong-2-c0NT.webp'
 projectTags: [{"value":"code","label":"Code"},{"value":"design","label":"Design"},{"label":"Sound","value":"sound"},{"value":"featured","label":"Featured"}]
 videoUrl: 'https://www.youtube.com/embed/8z_00In-8Ig?si=8d1Xh0T6rPLXMmk4'
 gitHubUrl: 'https://github.com/jefftbyrd/Earthsong'
-websiteUrl: 'https://earthsong.world/'
+websiteUrl: 'https://listentotheplanet.org'
 additionalImages: 'earthsong-globe-2.webp, earthsong-shuffling.webp'
 thumbnailImage: 'earthsong-thumb.webp'
 bigImage: 'earthsong-big.webp'
