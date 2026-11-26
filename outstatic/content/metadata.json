@@ -1,6 +1,6 @@
 {
   "commit": "d8c6c8ce7e5b47cbd778dbbc6331c79d52fd3224",
-  "generated": "2026-11-26T19:12:09.176Z",
+  "generated": "2026-11-26T19:12:38.547Z",
   "metadata": [
     {
       "__outstatic": {
@@ -1185,7 +1185,7 @@
     {
       "__outstatic": {
         "commit": "d8c6c8ce7e5b47cbd778dbbc6331c79d52fd3224",
-        "hash": "173335062",
+        "hash": "3416009952",
         "path": "outstatic/content/work/earthsong.md"
       },
       "additionalImages": "earthsong-globe-2.webp, earthsong-shuffling.webp",

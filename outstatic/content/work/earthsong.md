@@ -25,7 +25,7 @@ section: [{"label":"code","value":"code"},{"label":"experimental","value":"exper
 publishedAt: '2025-01-27T21:44:17.556Z'
 ---
 
-## [**EARTH SONG**](https://earthsong.world/) is...
+## [**EARTH SONG**](https://listentotheplanet.org) is...
 
 - a portal for exploring the sounds of other places
 - a tool for sonic inspiration
